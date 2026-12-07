@@ -3,9 +3,9 @@ import { kits } from "./kit_list";
 export default function Kits() {
     return(
         <div className="flex flex-1 bg-black">
-            <main className="flex flex-1 bg-black">
-                {kits.map((item) => (
-                    <KitCard title={item.title} image_link={item.image_link} ></KitCard>
+            <main className="flex flex-1 flex-wrap bg-black justify-center">
+                {kits.map((item, index) => (
+                    <KitCard title={item.title} image_link={item.image_link} key={index}></KitCard>
                 ))}
             </main>
         </div>
