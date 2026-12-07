@@ -1,7 +1,7 @@
 import Link from "next/link"
 export default function Header() {
     return(
-        <div className="navbar bg-base-100 shadow-sm">
+        <div className="navbar bg-teal-900 shadow-sm">
             <div className="navbar-start">
                     <Link href="/" className="text-xl btn btn-ghost">
                         Kit collection
