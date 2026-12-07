@@ -1,9 +1,12 @@
+import { kits } from "./kit_list";
+
 export default function Kits() {
     return(
         <div className="flex flex-1 bg-black">
             <main className="flex flex-1 bg-black">
-                <KitCard image_link="https://cloudfront-eu-central-1.images.arcpublishing.com/leparisien/XP6N4OH5VVGMNEWUBVIYROBM3Y.jpg" title="PSG Home 2025 - Ousmane Dembélé"></KitCard>
-                <KitCard image_link="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROlFS_8SenYdCPd6KtxOdsvfvQBOkX1NTj51LgJazu2A&s=10" title="Argentina Home 2026 - Lionel Messi"></KitCard>
+                {kits.map((item) => (
+                    <KitCard title={item.title} image_link={item.image_link} ></KitCard>
+                ))}
             </main>
         </div>
     )
